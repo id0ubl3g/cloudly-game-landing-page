@@ -74,7 +74,9 @@ Cloudly Game Landing is a static page, with plain HTML, CSS and JavaScript and n
   │   └── home.png
   ├── assets/
   │   ├── avatars/
-  │   │   └── robo.svg
+  │   │   ├── alien.webp
+  │   │   ├── dino.webp
+  │   │   └── gato.webp
   │   ├── consoles/
   │   │   ├── arcade.webp
   │   │   ├── ...
@@ -89,14 +91,11 @@ Cloudly Game Landing is a static page, with plain HTML, CSS and JavaScript and n
   │   │   ├── nsmb-screenshot.webp
   │   │   └── sfa3-screenshot.webp
   │   ├── pixel/
-  │   │   ├── alien.svg
   │   │   ├── cartridge.svg
   │   │   ├── flame.svg
-  │   │   ├── gato.svg
   │   │   ├── heart.svg
   │   │   ├── rankDiamond.svg
   │   │   ├── rankEmerald.svg
-  │   │   ├── robo.svg
   │   │   └── stopwatch.svg
   │   ├── apple-touch-icon.png
   │   ├── favicon.png
@@ -110,7 +109,7 @@ Cloudly Game Landing is a static page, with plain HTML, CSS and JavaScript and n
   └── styles.css
 ```
 
-The pixel art in `assets/pixel/` and `assets/avatars/` is exported from `src/sprites.ts` of the frontend, and the icons, logo and mascot come from its `public/` folder. `assets/games/` holds the covers and screenshots of catalog games shown on the devices of the opening screen, and `assets/consoles/` the console artwork of the app.
+The pixel art in `assets/pixel/` is exported from `src/sprites.ts` of the frontend, `assets/avatars/` holds its player avatars already drawn over their profile backgrounds, and the icons, logo and mascot come from its `public/` folder. `assets/games/` holds the covers and screenshots of catalog games shown on the devices of the opening screen, and `assets/consoles/` the console artwork of the app.
 
 ## Prerequisites
 
@@ -149,7 +148,7 @@ Open `http://localhost:8000`. To publish it, upload the folder to any static hos
 <!-- markdownlint-disable MD033 -->
 
 <p align="center">
-  <img src=".github/cloudly.png" alt="Cloudly help chat answering what Cloudly Game is, with new suggestions below the answer" width="380">
+  <img src=".github/cloudly.png" alt="Cloudly help chat answering what Cloudly Game is, with new suggestions below the answer" width="340">
 </p>
 
 <!-- markdownlint-enable MD033 -->
@@ -162,7 +161,7 @@ Open `http://localhost:8000`. To publish it, upload the folder to any static hos
 ## How the Page Follows the App
 
 1. Colors, radii, buttons, the console shelf colors and artwork, the home, catalog and play screens on the devices, the live card, the room seats, the save slots, the XP bar, the combo tile, the ranked scoreboard, the elo card, the ranking, the event bracket and the event alerts copy the styles of the frontend, so the page looks like the product. The app, in turn, uses the footer and the loading screen of the page.
-2. The pixel art (rank icons, avatars, flame, cartridge, stopwatch and heart) is generated from the sprite patterns of the frontend and saved as SVG files.
+2. The pixel art (rank icons, flame, cartridge, stopwatch and heart) is generated from the sprite patterns of the frontend and saved as SVG files.
 3. The names, numbers and rewards shown in the features match what the platform does, such as twelve consoles, up to four players, three save slots, levels earned with XP in any match and shown as a number, apart from the elo, ranked series in FT2 in the fighting games that have ranked switched on, elos from Cobre to Ametista earned only in ranked, the top 50 in the ranking, and tournaments in 1v1 or in pairs with one point per win, a call 10 minutes before the start and 5 minutes to join the room when the match is called.
 
 ## License
