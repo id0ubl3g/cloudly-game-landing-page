@@ -115,7 +115,7 @@ a { color: var(--accent-soft); }
   text-decoration: none;
 }
 
-.brand-mascot { position: relative; display: block; flex: none; width: 40px; height: 32px; }
+.brand-mascot { position: relative; display: block; flex: none; width: 40px; height: 33px; }
 
 .brand-cloud {
   position: relative;
@@ -361,7 +361,7 @@ html.is-loaded .intro { animation: intro-in 0.8s var(--ease) both; animation-del
 
 .sketch-tabs .is-active { background: var(--brand-gradient); color: #fff; }
 
-.sketch-me { width: 4.4cqw; height: 4.4cqw; padding: 0.4cqw; border-radius: 50%; background: var(--surface-2); image-rendering: pixelated; }
+.sketch-me { width: 4.4cqw; height: 4.4cqw; border-radius: 25%; }
 
 .sketch-featured { position: relative; flex: 1; min-height: 0; overflow: hidden; border-radius: 1.6cqw; }
 
@@ -922,7 +922,7 @@ h3 { font-size: 20px; font-weight: 600; }
 
 .room-seat.is-empty .room-seat-badge { background: var(--border); color: var(--text-muted); }
 
-.seat-avatar { width: 26px; height: 26px; border-radius: 50%; box-shadow: 0 0 0 2px var(--bg), 0 0 0 3px rgba(137, 87, 245, 0.5); image-rendering: pixelated; }
+.seat-avatar { width: 26px; height: 26px; border-radius: 25%; box-shadow: 0 0 0 2px var(--bg), 0 0 0 3px rgba(137, 87, 245, 0.5); }
 
 .room-seat-name { flex: 1; min-width: 0; overflow: hidden; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
 

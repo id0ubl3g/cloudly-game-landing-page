@@ -313,7 +313,7 @@ if ('IntersectionObserver' in window) {
 }
 
 const HELP_QUESTIONS = [
-  ['O que é o Cloudly Game?', 'Uma plataforma para jogar clássicos dos videogames direto no navegador. Os jogos rodam nos nossos servidores e chegam até você em vídeo, com resposta rápida aos seus comandos.', ['o que e', 'cloud game', 'cloudly game', 'cloudly', 'plataforma', 'como funciona', 'servidor', 'streaming']],
+  ['O que é o Cloudly Game?', 'Uma plataforma para jogar clássicos dos videogames direto no navegador. A maioria dos jogos roda no seu próprio aparelho, e os de Nintendo 64, PlayStation 1 e Nintendo DS rodam nos nossos servidores e chegam até você em vídeo.', ['o que e', 'cloud game', 'cloudly game', 'cloudly', 'plataforma', 'como funciona', 'servidor', 'streaming']],
   ['Quando a plataforma abre?', 'Em breve. Estamos nos últimos ajustes, e o botão Jogar agora desta página vai levar direto para a plataforma assim que ela entrar no ar.', ['quando', 'lanca', 'lancamento', 'abre', 'data', 'no ar', 'disponivel', 'estreia', 'em breve', 'jogar agora']],
   ['Funciona na TV?', 'Funciona. Abra pelo navegador da TV ou de um computador ligado nela e jogue com controle, como num videogame.', ['tv', 'televisao', 'smart tv', 'telao']],
   ['Preciso instalar alguma coisa?', 'Não. Basta abrir no navegador, no computador, no celular ou na TV.', ['instalar', 'baixar', 'download', 'app', 'aplicativo', 'programa', 'emulador']],
@@ -353,7 +353,7 @@ function scrollLog() {
 function helpMessage(text, from) {
   const row = document.createElement('div')
   row.className = `help-row help-row-${from}`
-  if (from === 'bot') row.innerHTML = '<span class="help-avatar" aria-hidden="true"><img src="assets/mascot-sm.png" alt="" width="24" height="19" /></span>'
+  if (from === 'bot') row.innerHTML = '<span class="help-avatar" aria-hidden="true"><img src="assets/mascot-sm.png" alt="" width="24" height="20" /></span>'
   const bubble = document.createElement('div')
   bubble.className = 'help-message'
   const body = document.createElement('p')
@@ -391,7 +391,7 @@ function botReply(text, after) {
   helpBusy = true
   const typing = document.createElement('div')
   typing.className = 'help-row help-row-bot'
-  typing.innerHTML = '<span class="help-avatar" aria-hidden="true"><img src="assets/mascot-sm.png" alt="" width="24" height="19" /></span><div class="help-message is-typing" aria-label="Digitando"><span></span><span></span><span></span></div>'
+  typing.innerHTML = '<span class="help-avatar" aria-hidden="true"><img src="assets/mascot-sm.png" alt="" width="24" height="20" /></span><div class="help-message is-typing" aria-label="Digitando"><span></span><span></span><span></span></div>'
   helpLog.append(typing)
   scrollLog()
   setTimeout(() => {
