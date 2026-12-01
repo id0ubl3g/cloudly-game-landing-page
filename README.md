@@ -109,7 +109,7 @@ Cloudly Game Landing is a static page, with plain HTML, CSS and JavaScript and n
   └── styles.css
 ```
 
-The pixel art in `assets/pixel/` is exported from `src/sprites.ts` of the frontend, `assets/avatars/` holds its player avatars already drawn over their profile backgrounds, and the icons, logo and mascot come from its `public/` folder. `assets/games/` holds the covers and screenshots of catalog games shown on the devices of the opening screen, and `assets/consoles/` the console artwork of the app.
+The pixel art in `assets/pixel/` is exported from `src/sprites.ts` of the frontend, `assets/avatars/` holds three of its characters already drawn over their profile backgrounds (Dino over Selva, Alien over Espaço and Gato over Cidade de dia), and the icons, logo and mascot come from its `public/` folder. `assets/games/` holds the covers and screenshots of catalog games shown on the devices of the opening screen, and `assets/consoles/` the console artwork of the app.
 
 ## Prerequisites
 
