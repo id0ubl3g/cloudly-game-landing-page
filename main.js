@@ -314,7 +314,7 @@ if ('IntersectionObserver' in window) {
 
 const HELP_QUESTIONS = [
   ['O que é o Cloudly Game?', 'Uma plataforma para jogar clássicos dos videogames direto no navegador. A maioria dos jogos roda no seu próprio aparelho, e os de Nintendo 64, PlayStation 1 e Nintendo DS rodam nos nossos servidores e chegam até você em vídeo.', ['o que e', 'cloud game', 'cloudly game', 'cloudly', 'plataforma', 'como funciona', 'servidor', 'streaming']],
-  ['Quando a plataforma abre?', 'Em breve. Estamos nos últimos ajustes, e o botão Jogar agora desta página vai levar direto para a plataforma assim que ela entrar no ar.', ['quando', 'lanca', 'lancamento', 'abre', 'data', 'no ar', 'disponivel', 'estreia', 'em breve', 'jogar agora']],
+  ['Quando a plataforma abre?', 'Já está no ar! Toque em Jogar agora ou acesse cloudlygame.tech.', ['quando', 'lanca', 'lancamento', 'abre', 'data', 'no ar', 'disponivel', 'estreia', 'em breve', 'jogar agora']],
   ['Funciona na TV?', 'Funciona. Abra pelo navegador da TV ou de um computador ligado nela e jogue com controle, como num videogame.', ['tv', 'televisao', 'smart tv', 'telao']],
   ['Preciso instalar alguma coisa?', 'Não. Basta abrir no navegador, no computador, no celular ou na TV.', ['instalar', 'baixar', 'download', 'app', 'aplicativo', 'programa', 'emulador']],
   ['Funciona no celular?', 'Sim. No celular você joga pelo navegador com controles na tela, pelo toque.', ['celular', 'smartphone', 'android', 'iphone', 'tablet', 'mobile', 'toque']],
